@@ -1,0 +1,646 @@
+body,
+html{
+    padding: 0;
+    margin: 0;
+    background-color: #0b0f1a;
+    scroll-behavior: smooth;
+      /* font-family: 'Poppins', sans-serif; */
+
+
+}
+
+nav{
+    justify-content: space-between;
+
+    height: 80px;
+    background-color: #161b2e;
+    position: fixed;
+    z-index: 999;
+    width: 100% ;
+    align-items: center;
+}
+.button1{}
+ul{
+    margin-top: -10px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+a{
+    transition: all 1s ease-in-out;
+    color: #ffffff;
+    
+    text-decoration: none;
+
+}
+a:hover{
+    transition: all 1s ease-out;
+    color: #7f5cff;
+}
+
+nav img {
+    border-radius: 25px ;
+}
+nav h1{
+    color: #ffffff;
+    margin-left: -180px;
+}
+nav span{
+    color: #7f5cff;
+}
+.explore{
+    border-radius: 25px;
+    background-color: #123D99;
+    color: #ffffff;
+    
+}
+.explore:hover{
+    color:blue;
+}
+.hero_section{
+    padding-top: 300px;
+    color: #EDEDED;
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+
+
+}
+
+.hero_section img{
+    transition: all .5s ease-in-out;
+
+    margin-top: -100px;
+    border-radius: 25px;
+}
+.hero_section img:hover{
+    transition: all .5s ease-in-out;
+    transform: scale(1.3);
+}
+
+
+.h1Categories {
+
+    color: #123D99;
+}
+
+
+.h3Categories {
+    color: #ffffff;
+    size: 100;
+}
+
+.section1 h2{
+    position: absolute;
+    top: -20px;
+    left: 100px ;
+    color: #ffffff;
+
+}
+
+.section1{
+        border: 2px solid #00fff7;
+    transition: all 1s ease-in-out;
+
+    position: relative;
+    background-color: #051a5561;
+    width: 255px;
+    height: 260px;
+    border-radius: 25px;
+}
+
+
+
+
+.section1:hover{
+    transition: all 1s ease-in-out;
+    transform: scale(1.2);
+}
+
+.section1 img{
+    border-radius: 25px;
+}
+.section1 h4{
+    color: #ffffff;
+}
+
+
+.section1 button{
+    background-color: #07277e9a;
+        border: 2px solid #00fff7;
+    border-radius: 25px;
+
+
+
+}
+
+
+
+
+
+
+
+.section2 h2{
+    position: absolute;
+    top: -20px;
+    left: 100px ;
+    color: #ffffff;
+
+}
+
+
+.section2{
+        border: 2px solid #00fff7;
+    transition: all 1s ease-in-out;
+
+    position: relative;
+    background-color: #051a5561;
+    width: 255px;
+    height: 260px;
+    border-radius: 25px;
+}
+
+
+
+.section2:hover{
+    transition: all 1s ease-in-out;
+    transform: scale(1.2);
+}
+
+
+.section2 img{
+    border-radius: 25px;
+    height: 170px;
+}
+.section2 h4{
+    color: #ffffff;
+}
+
+
+.section2 button{
+    background-color: #07277e9a;
+        border: 2px solid #00fff7;
+    border-radius: 25px;
+
+
+
+}
+
+.section2 span{
+    position: absolute;
+    top: 0;
+    left: 110px ;
+    color: rgb(83, 73, 4);
+    font-size: xx-large;
+    color: #ffffff;
+
+}
+
+
+
+
+.categories{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section3 h2{
+    position: absolute;
+    top: -20px;
+    left: 100px ;
+    color: #ffffff;
+
+}
+
+
+.section3{
+        border: 2px solid #00fff7;
+    transition: all 1s ease-in-out;
+
+    position: relative;
+    background-color: #051a5561;
+    width: 255px;
+    height: 260px;
+    border-radius: 25px;
+}
+
+
+
+.section3:hover{
+    transition: all 1s ease-in-out;
+    transform: scale(1.2);
+}
+
+
+
+.section3 img{
+    border-radius: 25px;
+    height: 170px;
+}
+.section3 h4{
+    color: #ffffff;
+}
+
+
+.section3 button{
+    background-color: #07277e9a;
+        border: 2px solid #00fff7;
+    border-radius: 25px;
+
+
+
+}
+
+.section3 span{
+    position: absolute;
+    top: 0;
+    left: 90px ;
+    color: rgb(83, 73, 4);
+    font-size: xx-large;
+    color: #ffffff;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section4 h2{
+    position: absolute;
+    top: -20px;
+    left: 100px ;
+    color: #ffffff;
+
+}
+
+
+.section4{
+        border: 2px solid #00fff7;
+    transition: all 1s ease-in-out;
+
+    position: relative;
+    background-color: #051a5561;
+    width: 255px;
+    height: 260px;
+    border-radius: 25px;
+}
+.section4 img{
+    border-radius: 25px;
+    height: 170px;
+}
+.section4 h4{
+    color: #ffffff;
+}
+
+
+.section4 button{
+    background-color: #07277e9a;
+        border: 2px solid #00fff7;
+    border-radius: 25px;
+
+
+
+}
+
+.section4 span{
+    position: absolute;
+    top: 0;
+    left: 70px ;
+    color: rgb(83, 73, 4);
+    font-size: xx-large;
+    color: #ffffff;
+
+}
+.section4:hover{
+    transition: all 1s ease-in-out;
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+.categories__2{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.feature img{
+        border: 2px solid #00fff7;
+        border-radius: 30px;
+        margin-left: 500px;
+}
+
+
+
+.feature h1 {
+    color: #00fff7;
+}
+
+.feature h2{
+    font-weight: 100;
+    font-size: large;
+    
+    color: #ffffff;
+}
+
+
+
+
+
+.about h1{
+color: #00fff7;
+}
+.about h2{
+    color: #ffffff;
+    width: 500px;
+}
+
+
+.content h1{
+    color: #00fff7;
+}
+.content h2{
+    color: #ffffff;
+}
+.content input{
+    background-color: #00fff7;
+    border: 2px solid #00fff7;
+    border-radius: 25px;
+    width: 250px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* الفوتر الأساسي */
+.site-footer{
+  background-color: #1A2B4C; /* بني غامق / كحلي */
+    color: #F5F5F5;
+    padding: 40px 20px 20px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* حاوية الأعمدة */
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}  
+
+/* كل عمود */
+.footer-about, .footer-links, .footer-contact{
+  flex: 1 1 250px; /* responsive */
+    min-width: 250px;
+}
+
+/* عناوين الأعمدة */
+.footer-about h3,
+.footer-links h4,
+.footer-contact h4{
+    margin-bottom: 15px;
+  color: #C9A24D; /* لمسة ذهبية */
+}
+
+/* نصوص الأعمدة */
+.footer-about p,
+.footer-contact p{
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+/* قائمة الروابط */
+.footer-links ul{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li{
+    margin-bottom: 8px;
+}
+
+.footer-links a{
+    color: #F5F5F5;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover{
+    color: #C9A24D;
+}
+
+/* أيقونات التواصل */
+.social-icons a{
+    margin-right: 12px;
+}
+
+.social-icons img{
+    width: 28px;
+    height: 28px;
+    filter: brightness(0) invert(1); /* أبيض */
+    transition: 0.3s;
+}
+
+.social-icons img:hover{
+  filter: brightness(0) invert(0.7); /* تأثير hover */
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #C9A24D;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ميدياكوير */
+
+
+
+
+
+
+/* Tablets (768px–991px) */
+@media (max-width: 991px) {
+    .hero_section {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 80px;
+    }
+
+    .categories,
+    .categories__2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .feature img {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav h1 {
+        margin-left: 0;
+    }
+}
+
+/* Mobile Large (576px–767px) */
+@media (max-width: 767px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero_section {
+        padding-top: 60px;
+    }
+
+    .section1,
+    .section2,
+    .section3,
+    .section4 {
+        width: 90%;
+        height: auto;
+    }
+
+    .hero_section img {
+        max-width: 80%;
+    }
+}
+
+/* Mobile Small (<576px) */
+@media (max-width: 575px) {
+    nav {
+        padding: 10px;
+    }
+
+    .hero_section {
+        padding-top: 50px;
+        gap: 10px;
+    }
+
+    .section1,
+    .section2,
+    .section3,
+    .section4 {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero_section img {
+        width: 100%;
+    }
+
+    .feature img {
+        width: 100%;
+    }
+
+    .about h2,
+    .content h2 {
+        font-size: 0.9rem;
+    }
+}
